@@ -8,7 +8,7 @@ from app.routes.face import router as face_router
 from app.routes.attendance import router as attendance_router
 from app.routes.auth import router as auth_router
 from app.routes.dashboard import router as dashboard_router
-
+from app.routes.tts import router as tts_router
 tags_metadata = [
     {
         "name": "Authentication",
@@ -85,7 +85,7 @@ app.include_router(subjects_router)
 app.include_router(face_router)
 app.include_router(attendance_router)
 app.include_router(dashboard_router)
-
+app.include_router(tts_router)
 
 @app.on_event("startup")
 def on_startup():
